@@ -1,0 +1,125 @@
+/* Copyright (c) 2013, The Linux Foundation. All rights reserved.
+ *
+ * This program is free software; you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License version 2 and
+ * only version 2 as published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ */
+
+qcom,a50-id1-batterydata {
+	qcom,fcc-mah = <2670>;
+	qcom,default-rbatt-mohm = <144>;
+	qcom,rbatt-capacitive-mohm = <50>;
+	qcom,max-voltage-uv = <4400000>;
+	qcom,v-cutoff-uv = <3400000>;
+	qcom,chg-term-ua = <50000>;
+	qcom,batt-id-kohm = <10>;
+	qcom,battery-type = "a50-id1_2600mah";
+	qcom,vddmax-mv = <4400>;
+	htc,capacity = <2600>;
+	htc,batt_id = <1>;
+	htc,id_raw_min = <50>;
+	htc,id_raw_max = <250>;
+	htc,type = <1>;
+	htc,model_name = "B0PF6100";
+
+	qcom,ibat-acc-lut {
+		qcom,lut-col-legend = <(-20) 0 25>;
+		qcom,lut-row-legend = <0 250 500 1000>;
+		qcom,lut-data = <2578 2588 2586>,
+				<1329 2550 2561>,
+				<601 2463 2549>,
+				<53 1895 2520>;
+	};
+
+	qcom,rbatt-sf-lut {
+		qcom,lut-col-legend = <(-20) 0 25 40 60>;
+		qcom,lut-row-legend = <100 95 90 85 80>,
+				<75 70 65 60 55>,
+				<50 45 40 35 30>,
+				<25 20 16 13 11>,
+				<10 9 8 7 6>,
+				<5 4 3 2 1>;
+		qcom,lut-data = <1300 236 99 81 70>,
+				<1300 236 99 81 70>,
+				<1222 237 100 81 69>,
+				<1172 238 101 81 69>,
+				<1125 242 104 82 70>,
+				<1129 244 106 83 72>,
+				<1015 267 114 89 74>,
+				<999 241 112 91 75>,
+				<1000 238 121 94 78>,
+				<997 230 110 90 75>,
+				<1011 224 99 81 71>,
+				<1043 228 97 80 70>,
+				<1085 231 98 81 72>,
+				<1140 234 100 85 74>,
+				<1201 240 100 84 72>,
+				<1276 249 99 78 69>,
+				<1368 258 97 78 68>,
+				<1454 263 99 79 68>,
+				<1518 269 99 78 68>,
+				<1544 276 100 80 69>,
+				<1544 279 102 81 71>,
+				<1438 276 103 82 72>,
+				<1415 281 104 83 74>,
+				<1462 290 106 84 75>,
+				<1521 297 106 83 72>,
+				<1684 298 104 82 72>,
+				<2002 304 104 83 74>,
+				<2359 320 108 87 77>,
+				<2822 347 118 97 88>,
+				<4361 694 172 126 107>;
+	};
+
+	qcom,fcc-temp-lut {
+		qcom,lut-col-legend = <(-20) 0 25 40 60>;
+		qcom,lut-data = <2631 2641 2638 2636 2624>;
+	};
+
+	qcom,pc-temp-ocv-lut {
+		qcom,lut-col-legend = <(-20) 0 25 40 60>;
+		qcom,lut-row-legend = <100 95 90 85 80>,
+				<75 70 65 60 55>,
+				<50 45 40 35 30>,
+				<25 20 16 13 11>,
+				<10 9 8 7 6>,
+				<5 4 3 2 1>,
+				<0>;
+		qcom,lut-data = <4402 4398 4388 4384 4378>,
+				<4301 4324 4324 4322 4316>,
+				<4228 4262 4264 4262 4258>,
+				<4170 4206 4206 4204 4200>,
+				<4114 4152 4151 4149 4144>,
+				<4078 4100 4097 4095 4092>,
+				<3978 4056 4056 4050 4042>,
+				<3926 3968 3986 3996 3996>,
+				<3888 3928 3953 3956 3954>,
+				<3851 3892 3904 3906 3905>,
+				<3826 3858 3862 3864 3863>,
+				<3808 3830 3834 3834 3834>,
+				<3792 3808 3812 3812 3811>,
+				<3778 3790 3793 3794 3792>,
+				<3764 3776 3777 3776 3770>,
+				<3748 3764 3762 3754 3742>,
+				<3732 3745 3742 3732 3718>,
+				<3716 3722 3716 3707 3692>,
+				<3700 3708 3696 3688 3676>,
+				<3688 3701 3688 3680 3668>,
+				<3680 3698 3687 3679 3667>,
+				<3673 3695 3686 3678 3665>,
+				<3663 3692 3684 3676 3663>,
+				<3650 3686 3679 3670 3656>,
+				<3632 3674 3666 3656 3638>,
+				<3606 3646 3636 3624 3601>,
+				<3568 3599 3587 3574 3552>,
+				<3515 3534 3522 3510 3491>,
+				<3433 3443 3434 3425 3407>,
+				<3289 3301 3301 3296 3276>,
+				<3000 3000 3000 3000 3000>;
+	};
+};
